@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elavarasi's Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f0f4f8;
+            color: #333;
+        }
+
+        header {
+            background-color: #ff6f61;
+            padding: 1rem;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+            text-align: center;
+        }
+
+        header h1 {
+            color: white;
+            font-size: 2rem;
+        }
+
+        nav {
+            background-color: #ff6f61;
+            padding: 1rem;
+            position: fixed;
+            width: 100%;
+            top: 4rem;
+            z-index: 100;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 1.5rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffd700;
+        }
+
+        section {
+            padding: 5rem 2rem;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        #about {
+            background-color: #fff0f5;
+            margin-top: 6rem;
+        }
+
+        #interests {
+            background-color: #e6e6fa;
+        }
+
+        #skills {
+            background-color: #f0fff0;
+        }
+
+        #projects {
+            background-color: #fffacd;
+        }
+
+        #contact {
+            background-color: #e0ffff;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #ff6f61;
+        }
+
+        p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            line-height: 1.6;
+        }
+
+        .skills-list,
+        .projects-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        .skill-item,
+        .project-item {
+            background-color: #ff6f61;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            transition: transform 0.3s;
+        }
+
+        .skill-item:hover,
+        .project-item:hover {
+            transform: scale(1.1);
+        }
+
+        .contact-links a {
+            color: #ff6f61;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-size: 1.1rem;
+        }
+
+        .contact-links a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #ff6f61;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            position: relative;
+            width: 100%;
+        }
+
+        footer p {
+            font-size: 1rem;
+            font-style: italic;
+             text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav ul li {
+                margin: 0.5rem 0;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            p {
+                font-size: 1rem;
+            }
+
+            header h1 {
+                font-size: 1.5rem;
+               
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Elavarasi</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#interests">Interests</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact Me</a></li>
+        </ul>
+    </nav>
+
+    <section id="about">
+        <h1>About Me</h1>
+        <p>Hi, I'm Elavarasi! I'm passionate about creating and learning new things. I love working on exciting projects
+            and bringing ideas to life with a touch of creativity!</p>
+    </section>
+
+    <section id="interests">
+        <h1>Interests</h1>
+        <p>I enjoy exploring web development, graphic design, and music. In my free time, you can find me sketching,
+            coding fun projects, or listening to my favorite tunes!</p>
+    </section>
+
+    <section id="skills">
+        <h1>Skills</h1>
+        <p>Here are some of the skills I've picked up along the way:</p>
+        <div class="skills-list">
+            <span class="skill-item">HTML</span>
+            <span class="skill-item">CSS</span>
+            <span class="skill-item">JavaScript</span>
+            <span class="skill-item">Python</span>
+            <span class="skill-item">Graphic Design</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h1>Projects</h1>
+        <p>Check out some of my cool projects:</p>
+        <div class="projects-list">
+            <span class="project-item">Personal Blog</span>
+            <span class="project-item">E-commerce Website</span>
+            <span class="project-item">Portfolio Site</span>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h1>Contact Me</h1>
+        <p>Feel free to reach out to me! I'm always up for a chat.</p>
+        <div class="contact-links">
+            <a href="mailto:elavarasi@example.com">Email</a>
+            <a href="https://github.com/elavarasi" target="_blank">GitHub</a>
+            <a href="https://linkedin.com/in/elavarasi" target="_blank">LinkedIn</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>"Dream big, create bold, and shine bright!"</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav ul li a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const targetSection = document.getElementById(targetId);
+                window.scrollTo({
+                    top: targetSection.offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add playful animation on page load
+        window.addEventListener('load', () => {
+            document.querySelectorAll('section').forEach(section => {
+                section.style.opacity = 0;
+                section.style.transition = 'opacity 1s';
+                setTimeout(() => {
+                    section.style.opacity = 1;
+                }, 500);
+            });
+        });
+    </script>
+</body>
+
+</html>
